@@ -147,11 +147,6 @@ This repository contains a high-performance, PyTorch-based implementation of the
 
 The core of the implementation is the MI300XOptimizedAllToAll class, which provides an efficient mechanism to handle the "scatter" (dispatch) and "gather" (combine) operations inherent in MoE token routing.
 
-Author: Gemini
-
-Date: September 27, 2025
-
-Location: Kolkata, West Bengal, India
 
 🚀 Motive: The Need for Speed in MoE
 
